@@ -45,7 +45,7 @@ Vowels
     | /aɪ/      | *price*  | *my*    |
     | /ɔɪ/      | *choice* | *boy*   |
     | /aʊ/      | *mouth*  | *now*   |
-    | /oʊ/      | *goat*   | *go*    |
+    | /əʊ/      | *goat*   | *go*    |
     | /ɪə/ (RP) | *near*   | *here*  |
     | /eə/ (RP) | *square* | *care*  |
     | /ʊə/ (RP) | *cure*   | *tour*  |
@@ -103,16 +103,16 @@ English Alphabet
     | C      | /siː/ (see)                                  |
     | D      | /diː/ (dee)                                  |
     | E      | /iː/ (ee)                                    |
-    | F      | /ɛf/ (ef)                                    |
+    | F      | /ef/ (ef)                                    |
     | G      | /dʒiː/ (gee)                                 |
     | H      | /eɪtʃ/ (aitch)                               |
     | I      | /aɪ/ (eye)                                   |
     | J      | /dʒeɪ/ (jay)                                 |
     | K      | /keɪ/ (kay)                                  |
-    | L      | /ɛl/ (el)                                    |
-    | M      | /ɛm/ (em)                                    |
-    | N      | /ɛn/ (en)                                    |
-    | O      | /oʊ/ (oh)                                    |
+    | L      | /el/ (el)                                    |
+    | M      | /em/ (em)                                    |
+    | N      | /en/ (en)                                    |
+    | O      | /əʊ/ (oh)                                    |
     | P      | /piː/ (pee)                                  |
     | Q      | /kjuː/ (cue)                                 |
     | R      | /ɑːr/ (ar in American English)               |
